@@ -44,6 +44,8 @@ Ardından tarayıcınızda [http://localhost:3000](http://localhost:3000) adresi
 *   `index.html`: Kullanıcı arayüzü. Chat ekranı ve giriş sayfalarını içerir.
 *   `package.json`: Proje bağımlılıkları ve makroları.
 
+## 📂 Yama HAKKINDA
+   `knowledge_base.json`: Botun "beyni". ilerleyen sürede güncelenecek ve insanların kendi kodunda kulanılabilir bir kütphaneye donuşecek.
 ## 👨‍💻 Geliştirici
 
 Bu proje **Kadir Efe Yılmaz** tarafından geliştirilmiştir.
