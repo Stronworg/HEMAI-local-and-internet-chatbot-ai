@@ -1,5 +1,8 @@
 # HemAI - Yapay Zeka Asistanı
 
+HemAI – Human Empowered Machine Intelligence
+👉 İnsan tarafından güçlendirilmiş makine zekâsı
+
 HemAI, yerel bilgi tabanı, internet araştırması ve üretken yapay zeka (OpenAI) yeteneklerini birleştiren modern bir sohbet robotudur.
 
 ## 🚀 Özellikler
