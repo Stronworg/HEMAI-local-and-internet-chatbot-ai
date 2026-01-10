@@ -48,7 +48,7 @@ Ardından tarayıcınızda [http://localhost:3000](http://localhost:3000) adresi
 *   `package.json`: Proje bağımlılıkları ve makroları.
 
 ## 📂 Yama HAKKINDA
-   `knowledge_base.json`: Botun "beyni". ilerleyen sürede güncelenecek ve insanların kendi kodunda kulanılabilir bir kütphaneye donuşecek.
+   `knowledge_base.json`: Botun "beyni". ilerleyen sürede güncelenecek ve insanların kendi kodunda kulanılabilir bir kütüphaneye donuşecek.
 ## 👨‍💻 Geliştirici
 
-Bu proje **Kadir Efe Yılmaz** tarafından geliştirilmiştir.
+Bu proje **Kadir Efe YILMAZ** tarafından geliştirilmiştir.
